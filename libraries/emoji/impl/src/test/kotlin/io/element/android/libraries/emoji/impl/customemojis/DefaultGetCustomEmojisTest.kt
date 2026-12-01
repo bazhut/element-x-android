@@ -76,7 +76,7 @@ class DefaultGetCustomEmojisTest {
 
     @Test
     fun `invoke - returns an empty list when the user has no image pack`() = runTest {
-        val getCustomEmojis = createDefaultGetCustomEmojis { Result.success(null) }
+        val getCustomEmojis = createDefaultGetCustomEmojis(getAccountDataLambda = { Result.success(null) })
         assertThat(getCustomEmojis().getOrThrow()).isEmpty()
     }
 

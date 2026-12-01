@@ -45,7 +45,8 @@ internal object ImagePackParser {
             val image = element as? JsonObject ?: return@mapNotNull null
             val url = image["url"].stringOrNull()?.takeIf { it.isCustomEmojiKey() } ?: return@mapNotNull null
             val usage = image.usage() ?: packUsage
-            if (shortcode.isBlank() || (usage != null && USAGE_EMOTICON !in usage)) return@mapNotNull null
+            val isEmoticon = usage == null || USAGE_EMOTICON in usage
+            if (shortcode.isBlank() || !isEmoticon) return@mapNotNull null
             CustomEmoji(
                 shortcode = shortcode,
                 url = url,

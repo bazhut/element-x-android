@@ -122,7 +122,7 @@ androidx_preference = "androidx.preference:preference:1.2.1"
 androidx_webkit = "androidx.webkit:webkit:1.18.0"
 
 androidx_compose_bom = { module = "androidx.compose:compose-bom", version.ref = "compose_bom" }
-androidx_compose_material3 = { module = "androidx.compose.material3:material3", version = '1.5.0-rc01' }
+androidx_compose_material3 = { module = "androidx.compose.material3:material3", version = '1.5.0' }
 androidx_compose_material3_windowsizeclass = { module = "androidx.compose.material3:material3-window-size-class" }
 androidx_compose_material3_adaptive = "androidx.compose.material3:material3-adaptive-android:1.0.0-alpha06"
 androidx_compose_ui = { module = "androidx.compose.ui:ui" }
@@ -172,7 +172,7 @@ test_parameter_injector = "com.google.testparameterinjector:test-parameter-injec
 test_robolectric = "org.robolectric:robolectric:4.18.1"
 test_appyx_junit = { module = "com.bumble.appyx:testing-junit4", version.ref = "appyx" }
 test_paparazzi = { module = "app.cash.paparazzi:paparazzi", version.ref = "paparazzi" }
-test_composable_preview_scanner = "io.github.sergio-sastre.ComposablePreviewScanner:android:0.10.0"
+test_composable_preview_scanner = "io.github.sergio-sastre.ComposablePreviewScanner:android:0.10.1"
 test_detekt_api = { module = "dev.detekt:detekt-api", version.ref = "detekt" }
 test_detekt_test = { module = "dev.detekt:detekt-test", version.ref = "detekt" }
 
@@ -182,7 +182,7 @@ test_detekt_test = { module = "dev.detekt:detekt-test", version.ref = "detekt" }
 # https://github.com/matrix-org/matrix-rust-components-kotlin/commits/main/sdk/sdk-android/src/main/kotlin/org/matrix/rustcomponents/sdk/matrix_sdk_ffi.kt
 # All new features should not be implemented in the pull request that upgrades the version, developers should
 # only fix API breaks and may add some TODOs.
-matrix_sdk = "org.matrix.rustcomponents:sdk-android:26.11.25-nightly"
+matrix_sdk = "org.matrix.rustcomponents:sdk-android:26.11.29-nightly"
 rustls_platform_verifier = "org.rustls:rustls-platform-verifier:0.2.0"
 
 # Others
@@ -222,8 +222,8 @@ google_guava = "com.google.guava:guava:33.7.2-android"
 color_picker = "io.mhssn:colorpicker:1.0.0"
 
 # Analytics
-posthog = "com.posthog:posthog-android:3.72.8"
-sentry = "io.sentry:sentry-android:8.65.0"
+posthog = "com.posthog:posthog-android:3.77.1"
+sentry = "io.sentry:sentry-android:8.65.1"
 # main branch can be tested replacing the version with main-SNAPSHOT
 matrix_analytics_events = "com.github.matrix-org:matrix-analytics-events:0.39.0"
 

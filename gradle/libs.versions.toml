@@ -182,7 +182,7 @@ test_detekt_test = { module = "dev.detekt:detekt-test", version.ref = "detekt" }
 # https://github.com/matrix-org/matrix-rust-components-kotlin/commits/main/sdk/sdk-android/src/main/kotlin/org/matrix/rustcomponents/sdk/matrix_sdk_ffi.kt
 # All new features should not be implemented in the pull request that upgrades the version, developers should
 # only fix API breaks and may add some TODOs.
-matrix_sdk = "org.matrix.rustcomponents:sdk-android:26.11.29-nightly"
+matrix_sdk = "org.matrix.rustcomponents:sdk-android:26.12.02"
 rustls_platform_verifier = "org.rustls:rustls-platform-verifier:0.2.0"
 
 # Others
@@ -215,14 +215,14 @@ maplibre_compose = { module = "org.maplibre.compose:maplibre-compose", version.r
 maplibre_compose_runtime_vulkan = { module = "org.maplibre.compose:maplibre-compose-runtime-vulkan-android", version.ref = "maplibre-compose" }
 maplibre_compose_location_runtime_gms = { module = "org.maplibre.compose:location-runtime-gms", version.ref = "maplibre-compose" }
 opusencoder = "io.element.android:opusencoder:1.2.0"
-zxing_cpp = "io.github.zxing-cpp:android:3.1.1"
+zxing_cpp = "io.github.zxing-cpp:android:3.2.0"
 google_zxing = "com.google.zxing:core:3.5.4"
 google_guava = "com.google.guava:guava:33.7.2-android"
 
 color_picker = "io.mhssn:colorpicker:1.0.0"
 
 # Analytics
-posthog = "com.posthog:posthog-android:3.77.1"
+posthog = "com.posthog:posthog-android:4.1.0"
 sentry = "io.sentry:sentry-android:8.65.1"
 # main branch can be tested replacing the version with main-SNAPSHOT
 matrix_analytics_events = "com.github.matrix-org:matrix-analytics-events:0.39.0"

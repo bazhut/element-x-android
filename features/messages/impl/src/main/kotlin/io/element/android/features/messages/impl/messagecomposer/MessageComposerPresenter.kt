@@ -49,6 +49,7 @@ import io.element.android.libraries.core.mimetype.MimeTypes
 import io.element.android.libraries.designsystem.utils.snackbar.SnackbarDispatcher
 import io.element.android.libraries.designsystem.utils.snackbar.SnackbarMessage
 import io.element.android.libraries.di.annotations.SessionCoroutineScope
+import io.element.android.libraries.emoji.api.customemojis.EmptyGetCustomEmojis
 import io.element.android.libraries.emoji.api.picker.EmojiPickerPresenter
 import io.element.android.libraries.emoji.api.recentemojis.AddRecentEmoji
 import io.element.android.libraries.emoji.api.recentemojis.GetRecentEmojis
@@ -167,7 +168,12 @@ class MessageComposerPresenter(
     private val mediaSender = mediaSenderFactory.create(timelineMode = timelineController.mainTimelineMode())
 
     private val cameraPermissionPresenter = permissionsPresenterFactory.create(Manifest.permission.CAMERA)
-    private val emojiPickerPresenter = emojiPickerPresenterFactory.create(getRecentEmojis)
+
+    // The composer inserts emojis as text, which custom emojis (`mxc://` keys) can't be.
+    private val emojiPickerPresenter = emojiPickerPresenterFactory.create(
+        getRecentEmojis = getRecentEmojis,
+        getCustomEmojis = EmptyGetCustomEmojis,
+    )
     private var pendingEvent: MessageComposerEvent? = null
     private val suggestionSearchTrigger = MutableStateFlow<Suggestion?>(null)
 
